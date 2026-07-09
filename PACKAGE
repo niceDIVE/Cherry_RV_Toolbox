@@ -1,0 +1,17 @@
+package: Cherry RV 工具箱
+author: Cherry
+organization: Cherry
+version: 1.0
+requires: ''
+rv: 3.12.0
+openrv: 2.0.0
+
+modes:
+  - file: cherry_toolbox
+    load: immediate
+
+description: |
+    <p>
+    动画师专用的导入导出工具箱 — 智能导入、多视频对比、标记管理与导出。
+    在菜单栏显示「🎬 Cherry工具箱」菜单。
+    </p>
