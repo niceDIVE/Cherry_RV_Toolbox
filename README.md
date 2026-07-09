@@ -17,7 +17,7 @@
 >
 > 如果你花钱买到了这个工具,你被二道贩子骗了 — 请立即退款。
 >
-> 正版下载:本仓库 `release/` 目录 → `Cherry_RV_Toolbox-1.0.rvpkg`
+> 正版下载:本仓库 [Releases](../../releases) → `Cherry_RV_Toolbox-1.0.rvpkg`
 >
 > GPL-3.0 协议:可自由使用、修改、分发,但**必须开源、必须附带源码、不得闭源转卖**。
 
@@ -43,7 +43,7 @@
 
 ### 下载
 
-从此仓库 `release/` 目录获取 `Cherry_RV_Toolbox-1.0.rvpkg`(13KB)。
+从 [Releases](../../releases) 页面下载 `Cherry_RV_Toolbox-1.0.rvpkg`(13KB)。
 
 <details>
 <summary>📦 安装步骤(点击展开)</summary>
@@ -103,7 +103,7 @@ rvpkg -force -install -add "<OpenRV路径>\PlugIns" "Cherry_RV_Toolbox-1.0.rvpkg
 ├── cherry_hotkeys.py        ← 自定义热键
 ├── PACKAGE                  ← RV 包清单
 └── release/
-    ├── Cherry_RV_Toolbox-1.0.rvpkg   ← 下载这个
+    ├── Cherry_RV_Toolbox-1.0.rvpkg   ← 也可从 Releases 下载
     └── INSTALL.md                    ← 安装教程
 ```
 
